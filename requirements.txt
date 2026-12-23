@@ -1,0 +1,15 @@
+# ShelfMate Requirements
+# ======================
+
+# Java
+- Java JDK 26.0.1 or later
+
+# Database
+- MySQL Server 8.0 or later
+
+# JDBC Driver
+- MySQL Connector/J 8.0.xx (download from https://dev.mysql.com/downloads/connector/j/)
+
+# Optional
+- Docker and Docker Compose (for containerized setup)
+- Maven (for Maven build)
